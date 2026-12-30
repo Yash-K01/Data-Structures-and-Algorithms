@@ -50,4 +50,19 @@ Binary Search: works on sorted array/values.
     2nd half --> start = mid + 1
  (arr[mid] > key)
     1st half --> end = mid - 1
+
+Time Complexity: Relation between input size & number of operations.
+input size = n
+no. of operations = iterations in loop
+1st itr     arr size = n => n/2^0 (here 2^1-1)
+2nd itr     n/2 => n/2^1 (2^2-1)  --> The n is divided by 2 in each itr because binary search divide array in two parts ... till dont get a single element.
+3rd itr     n/4 => n/2^2 (2^3-1)
+.           .
+.           .
+x itr       1 ==> n/2^x-1 => 1
+                  n = 2^x-1  --> In math to solve power we take log(base 2) to both side.
+                  log(base 2)n = x-1
+                  x = log(base 2) n+1 --> Here base and +1 we ignore it dont affect more in TC
+                  x = log n --> 'x' is no. of itr & log n is 'x'
+TC = O(log n)
 */
