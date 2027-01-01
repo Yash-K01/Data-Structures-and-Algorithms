@@ -9,6 +9,8 @@ int main(){
     cout << pptr << " = " << &ptr << endl;
     cout << &pptr << endl;
     cout << "Value of a: " << **pptr << endl;
+    cout << pptr << endl;
+    
     return 0;
 }
 
