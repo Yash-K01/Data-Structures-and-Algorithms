@@ -2,10 +2,11 @@
 using namespace std;
 
 int main(){
-    int a = 10;
-    int *ptr = &a;
-    int **pptr = &ptr;
-    
+    int a = 10;         // *ptr, *pptr is used to store the memory address '*' is must otherwise it shows error.
+    int *ptr = &a;      // Basically in printing statement **pptr, *ptr, *(&a) used to print actual value.
+    int **pptr = &ptr;  // pptr, ptr prints the memory address store in side them.
+                        // &pptr, &ptr, &a prints there actual memory address where they have stored different value/address.
+                        
     cout << pptr << " = " << &ptr << endl;
     cout << &pptr << endl;
     cout << "Value of a: " << **pptr << endl;
